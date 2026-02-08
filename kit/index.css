@@ -1,0 +1,245 @@
+
+.google-sans-<uniquifier> {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+
+.rubik-<uniquifier> {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+
+.dm-sans-<uniquifier> {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.playfair-display-<uniquifier> {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+/* .body{
+    margin: 0px;
+    padding: 0px;
+} */
+
+#titles{
+    display: flex;
+    justify-content: space-between;
+    font-family: "Rubik", sans-serif;
+    position: fixed;
+    width: 100%;
+    height: 45px;
+    background-color: rgb(255, 255, 255);
+    top: 0;
+    left: 0;
+    font-weight: bold;
+}
+
+#properties{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 45%;
+
+}
+#kit-logo{
+    width: 78px;
+    height: 40px;
+
+}
+
+.btn-titles{
+    background: none;
+    border :none;
+    cursor: pointer;
+    padding: 5px 15px;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    font-family: "Rubik", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+.btn-titles:hover{
+    /* scale: 1.05; */
+    background-color: rgba(211, 211, 211, 0.541);
+}
+.btn-titles::after {
+  content: '⌄'; /* This is the "flesh" or down arrow */
+  font-size: 18px; /* Make the arrow slightly smaller than text */
+  transition: transform 0.3s ease; /* Smooth rotation for later */
+}
+
+#link-titles{
+    background: none;
+    border :none;
+    cursor: pointer;
+    padding: 5px 15px;
+    margin-top: 4px;
+    transition: all 0.5s ease;
+    border-radius: 5px;
+    color: inherit;
+    text-decoration: none;
+}
+#link-titles:hover{
+    /* scale: 1.05; */
+    background-color: rgba(211, 211, 211, 0.541);
+}
+
+/* --------------------------------------------------- */
+#accounts{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 35%;
+}
+.link-account{
+    background: none;
+    border :none;
+    cursor: pointer;
+    padding: 5px 10px;
+    margin-top: 4px;
+    transition: all 0.5s ease;
+    border-radius: 5px;
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.5s ease;
+
+}
+.link-account:hover{
+    background-color: rgba(211, 211, 211, 0.541);
+}
+#free-trial{
+    background-color: rgb(129, 214, 253);
+    transition: all 0.5s ease;
+}
+#free-trial:hover{
+    background-color: rgba(117, 191, 224, 0.521);
+}
+/*-----------------------------------------------------------------------------*/
+#PartOne{
+    display: flex;
+    justify-content: space-between;
+    height: 540px;
+}
+#textP1{
+    width: 42%;
+    margin-left: 15px;
+    background-color: rgba(236, 236, 236, 0.842);
+    padding: 10px 32px ;
+    padding-top: 0px;
+    margin-top: 50px;
+    padding-bottom: 30px;
+    border-radius: 15px;
+    display: block;
+    height: 90%;
+
+}
+#email{
+    padding-top: 0px;
+    font-size: 65px;
+    font-weight: bolder;
+    padding-bottom: 0px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 0px;
+    margin-top: 5%;
+}
+
+#stop{
+    margin-top: 10px;
+    padding-top: 0px;
+    font-size: 120%;
+    font-family: "Rubik", sans-serif;
+    font-weight: lighter;
+    margin-bottom: 50px;
+}
+#you-can{
+    font-weight: bold;
+}
+#free-trialP1{
+    background-color: rgb(129, 214, 253);
+    transition: all 0.5s ease;
+    margin-top: 20px;
+    font-weight: bold;
+    font-family: "DM Sans", sans-serif;
+    border-radius: 10px;
+    font-size: 15px;
+    padding: 15px 20px;
+}
+#free-trialP1:hover{
+    background-color: rgba(117, 191, 224, 0.521);
+}
+#daysTrial{
+    margin-top: 30px;
+    font-weight: lighter;
+    font-size: 13px;
+}
+#imgP1{
+    width: 45%;
+    background-color: aquamarine;
+    margin-right: 15px;
+    padding-top: 0px;
+    margin-top: 50px;
+    border-radius: 15px;
+    height: 95%;
+
+    
+}
+#person{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+/*-----------------------------------------------------------------------------*/
+#Slides{
+    overflow: hidden;
+    width: 100%;
+    padding: 20px 0;
+    font-family: "Rubik", sans-serif;
+
+}
+#scroll-content{
+    display: flex;
+    width: max-content;
+    margin: 15px ;
+    animation: horizontalScroll 20s linear infinite;
+}
+
+.item{
+    padding: 15px;
+    background-color: #ffffffb0;
+    border: 1px solid rgba(109, 109, 109, 0.349);
+    border-radius: 15px;
+    width: 300px;
+    flex-shrink: 0;
+    margin: 15px;
+    transition: all 0.5s ease;
+}
+.item:hover{
+    background-color: #e3e3e3b0;
+}
+@keyframes horizontalScroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* This moves the first set of 4 items out of view */
+        transform: translateX(-30%);
+    }
+}
+
